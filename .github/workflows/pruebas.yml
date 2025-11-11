@@ -31,3 +31,7 @@ jobs:
               echo "Iniciando pruebas automatizadas..."
               python -m pytest --routdir . -s 
                 echo "Pruebas completadas."
+          
+          - name: Notify test results
+            if: ${{failure()}}
+            run: echo "Algunas pruebas han fallado. Porfavor revisa los resultados."
