@@ -1,0 +1,15 @@
+{
+  "categorias": [
+    {
+      "id": 1,
+      "nombre": "Electr\u00f3nica"
+    }
+  ],
+  "productos": [
+    {
+      "id": 101,
+      "nombre": "Laptop",
+      "categoria_id": 1
+    }
+  ]
+}
